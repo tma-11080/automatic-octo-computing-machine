@@ -2867,10 +2867,6 @@ end
 D.Draggable(aw,ad,0.5)
 D.SetProperties(aw,av)
 
-local _mc=Instance.new("UICorner")
-_mc.CornerRadius=UDim.new(0,12)
-_mc.Parent=aw
-
 return aw
 end
 
@@ -4410,5 +4406,4 @@ end
 return as
 end
 
-Library = s
 return s
