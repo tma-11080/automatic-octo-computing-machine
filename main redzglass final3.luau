@@ -2867,6 +2867,10 @@ end
 D.Draggable(aw,ad,0.5)
 D.SetProperties(aw,av)
 
+local _mc=Instance.new("UICorner")
+_mc.CornerRadius=UDim.new(0,12)
+_mc.Parent=aw
+
 return aw
 end
 
@@ -4372,8 +4376,8 @@ as:Dialog(aA)
 end)
 
 -- HubIconをTabsScrollの親フレームに追加
-if ae.HubIcon and ae.HubIcon ~= "" then
-	local _tabFrame = ak:FindFirstChild("TabsScroll")
+if ab.HubIcon and ab.HubIcon ~= "" then
+	local _tabFrame = I:FindFirstChild("TabsScroll", true)
 	if _tabFrame then
 		local _iconFrameSize = ad.X.Offset - 16
 		local _iconFrame = Instance.new("Frame")
@@ -4392,7 +4396,7 @@ if ae.HubIcon and ae.HubIcon ~= "" then
 		_iconImg.AnchorPoint = Vector2.new(0.5, 0.5)
 		_iconImg.BackgroundColor3 = Color3.fromRGB(30, 30, 40)
 		_iconImg.BorderSizePixel = 0
-		_iconImg.Image = ae.HubIcon
+		_iconImg.Image = ab.HubIcon
 		_iconImg.ScaleType = Enum.ScaleType.Fit
 		_iconImg.ZIndex = 3
 		_iconImg.Parent = _iconFrame
@@ -4406,4 +4410,5 @@ end
 return as
 end
 
+Library = s
 return s
